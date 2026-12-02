@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - LifeDrop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a class="brand" href="index.html">
+    <img src="LOGO.png" alt="LifeDrop Logo">
+</a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="find.html">Find Donor</a>
+        <a href="register.html">Register</a>
+        <a href="request.html">Request Blood</a>
+        <a href="login.html">Login</a>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+
+    <button id="themeBtn" class="theme-btn">🌙 Dark Mode</button>
+</header>
+
+<main class="page">
+    <h1>Login</h1>
+    <p class="muted">This is a front-end demo login.</p>
+
+    <form id="loginForm" class="form-card">
+
+        <div class="field">
+            <label for="loginEmail">Email Address</label>
+            <input type="email" id="loginEmail" required placeholder="Enter email">
+        </div>
+
+        <div class="field">
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" required minlength="4" placeholder="Enter password">
+        </div>
+
+        <div class="actions">
+            <button type="submit" class="btn">Login</button>
+            <button type="reset" class="btn btn-outline">Clear</button>
+        </div>
+
+        <p id="loginMessage" class="message"></p>
+    </form>
+</main>
+
+<footer>© 2026 LifeDrop - Blood Donor Finder System</footer>
+
+<a class="whatsapp-btn" href="https://wa.me/923001234567"
+   target="_blank" rel="noopener noreferrer">☏</a>
+
+<script src="script.js"></script>
+</body>
+</html>

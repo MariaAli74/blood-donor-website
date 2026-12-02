@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Donor - LifeDrop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a class="brand" href="index.html">
+    <img src="LOGO.png" alt="LifeDrop Logo">
+</a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="find.html">Find Donor</a>
+        <a href="register.html">Register</a>
+        <a href="request.html">Request Blood</a>
+        <a href="login.html">Login</a>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+
+    <button id="themeBtn" class="theme-btn">🌙 Dark Mode</button>
+</header>
+
+<main class="page">
+    <h1>Find a Blood Donor</h1>
+    <p class="muted">Search donors by blood group and city.</p>
+
+    <form id="findDonorForm" class="form-card">
+
+        <div class="field">
+            <label for="bloodGroup">Select Blood Group</label>
+            <select id="bloodGroup">
+                <option value="">All Blood Groups</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+                <option>O+</option>
+                <option>O-</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label for="city">Enter City</label>
+            <input type="text" id="city" placeholder="e.g. Multan">
+        </div>
+
+        <div class="actions">
+            <button type="submit" class="btn">Search Donors</button>
+            <button type="reset" class="btn btn-outline">Clear</button>
+        </div>
+
+    </form>
+
+    <div id="searchResults" class="results"></div>
+</main>
+
+<footer>© 2026 LifeDrop - Blood Donor Finder System</footer>
+
+<a class="whatsapp-btn" href="https://wa.me/923001234567"
+   target="_blank" rel="noopener noreferrer">☏</a>
+
+<script src="script.js"></script>
+</body>
+</html>

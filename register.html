@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Donor - LifeDrop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a class="brand" href="index.html">
+        <img src="LOGO.png" alt="LifeDrop Logo">
+    </a>
+
+    <button class="menu-btn" id="menuBtn" type="button">
+        ☰
+    </button>
+
+    <nav id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="find.html">Find Donor</a>
+        <a href="register.html">Register</a>
+        <a href="request.html">Request Blood</a>
+        <a href="login.html">Login</a>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+
+    <button id="themeBtn" class="theme-btn" type="button">
+        🌙 Dark Mode
+    </button>
+</header>
+
+<main class="page">
+    <h1>Become a Blood Donor</h1>
+
+    <p class="muted">
+        Fill in your details to register as a demo donor.
+    </p>
+
+    <form id="registerForm" class="form-card">
+
+        <div class="field">
+            <label for="donorName">Full Name</label>
+            <input
+                type="text"
+                id="donorName"
+                required
+                placeholder="Enter your name">
+        </div>
+
+        <div class="field">
+            <label for="donorPhone">Phone Number</label>
+            <input
+                type="tel"
+                id="donorPhone"
+                required
+                placeholder="03XXXXXXXXX">
+        </div>
+
+        <div class="field">
+            <label for="donorGroup">Blood Group</label>
+
+            <select id="donorGroup" required>
+                <option value="">Choose Blood Group</option>
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+                <option value="O+">O+</option>
+                <option value="O-">O-</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label for="donorCity">City</label>
+            <input
+                type="text"
+                id="donorCity"
+                required
+                placeholder="Enter your city">
+        </div>
+
+        <div class="field">
+            <label class="check">
+                <input
+                    type="checkbox"
+                    id="donorConsent"
+                    required>
+                I agree to save this demo information in this browser.
+            </label>
+        </div>
+
+        <div class="actions">
+            <button type="submit" class="btn">
+                Register Donor
+            </button>
+
+            <button type="reset" class="btn btn-outline">
+                Clear
+            </button>
+        </div>
+
+        <p id="registerMessage" class="message" aria-live="polite"></p>
+
+    </form>
+</main>
+
+<footer>
+    © 2026 LifeDrop - Blood Donor Finder System
+</footer>
+
+<a
+    class="whatsapp-btn"
+    href="https://wa.me/923001234567"
+    target="_blank"
+    rel="noopener noreferrer">☏</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - LifeDrop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a class="brand" href="index.html">
+    <img src="LOGO.png" alt="LifeDrop Logo">
+</a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="find.html">Find Donor</a>
+        <a href="register.html">Register</a>
+        <a href="request.html">Request Blood</a>
+        <a href="login.html">Login</a>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+
+    <button id="themeBtn" class="theme-btn">🌙 Dark Mode</button>
+</header>
+
+<main class="page">
+    <h1>Dashboard</h1>
+    <p class="muted">View demo donors and blood requests.</p>
+
+    <div class="stats">
+        <div class="stat">
+            <strong id="donorCount">0</strong>
+            <span>Registered Donors</span>
+        </div>
+
+        <div class="stat">
+            <strong id="requestCount">0</strong>
+            <span>Blood Requests</span>
+        </div>
+    </div>
+
+    <section class="dashboard-section">
+        <h2>Registered Donors</h2>
+        <div id="dashboardDonors" class="results"></div>
+    </section>
+
+    <section class="dashboard-section">
+        <h2>Blood Requests</h2>
+        <div id="dashboardRequests" class="results"></div>
+    </section>
+
+    <button id="clearDataBtn" class="btn btn-danger">
+        Clear All Demo Data
+    </button>
+
+    <p id="dashboardMessage" class="message"></p>
+</main>
+
+<footer>© 2026 LifeDrop - Blood Donor Finder System</footer>
+
+<a class="whatsapp-btn" href="https://wa.me/923001234567"
+   target="_blank" rel="noopener noreferrer">☏</a>
+
+<script src="script.js"></script>
+</body>
+</html>

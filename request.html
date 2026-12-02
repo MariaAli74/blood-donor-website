@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Blood - LifeDrop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+
+    <a class="brand" href="index.html">
+        <img src="LOGO.png" alt="LifeDrop Logo">
+    </a>
+
+    <button class="menu-btn" id="menuBtn" type="button">
+        ☰ 
+    </button>
+
+    <nav id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="find.html">Find Donor</a>
+        <a href="register.html">Register</a>
+        <a href="request.html">Request Blood</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <button id="themeBtn" class="theme-btn">
+        🌙 Dark Mode
+    </button>
+
+</header>
+<main class="page">
+    <h1>Request Blood</h1>
+    <p class="muted">Fill in the form to create a demo blood request.</p>
+
+    <form id="requestForm" class="form-card">
+
+        <div class="field">
+            <label for="patientName">Patient Name</label>
+            <input type="text" id="patientName" required placeholder="Patient name">
+        </div>
+
+        <div class="field">
+            <label for="requestGroup">Required Blood Group</label>
+            <select id="requestGroup" required>
+                <option value="">Choose Blood Group</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+                <option>O+</option>
+                <option>O-</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label for="hospital">Hospital / Area</label>
+            <input type="text" id="hospital" required placeholder="Hospital name">
+        </div>
+
+        <div class="field">
+            <label for="requestCity">City</label>
+            <input type="text" id="requestCity" required placeholder="Enter city">
+        </div>
+
+        <div class="field">
+            <label for="contactPhone">Contact Number</label>
+            <input type="tel" id="contactPhone" required placeholder="03XXXXXXXXX">
+        </div>
+
+        <div class="field">
+            <label for="requestNote">Additional Details</label>
+            <textarea id="requestNote" rows="3" placeholder="Additional information"></textarea>
+        </div>
+
+        <div class="actions">
+            <button type="submit" class="btn">Submit Request</button>
+            <button type="reset" class="btn btn-outline">Clear</button>
+        </div>
+
+        <p id="requestMessage" class="message"></p>
+    </form>
+</main>
+
+<footer>© 2026 LifeDrop - Blood Donor Finder System</footer>
+
+<a class="whatsapp-btn" href="https://wa.me/923001234567"
+   target="_blank" rel="noopener noreferrer">☏</a>
+
+<script src="script.js"></script>
+</body>
+</html>
